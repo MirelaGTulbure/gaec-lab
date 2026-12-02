@@ -84,6 +84,7 @@ My research goals are to use NISAR L-band imagery to classify CONUS surface wate
 Furthermore, I intend to produce posterior limnetic methane flux estimates using an atmospheric inversion modeling approach that couples bottom-up quantities via NASA's GEOS-Chem chemical transport model with top-down atmospheric column quantities from TROPOMI and GOSAT satellites. 
 
 Previous publications:
+
 <a href = "https://doi.org/10.1080/20442041.2026.2699190"> Methane emissions from drowned river mouth estuaries of Lake Michigan are linked to lotic-lentic exchanges, (2026) </a>
 
 <a href = "https://doi.org/10.1002/lol2.70099"> Quantifying methane emissions from Laurentian Great Lakes estuaries using in situ measurements, remote sensing, and machine learning, (2026) </a>
