@@ -66,7 +66,7 @@ email: "deboast@ncsu.edu "
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Current Lab Members
+- Alumni
 ---
 
 I am an undergraduate student majoring in Environmental Sciences at North Carolina State University. I am interested in Geospatial Analytics and Conservation, as well as surface water extent and flooding.  

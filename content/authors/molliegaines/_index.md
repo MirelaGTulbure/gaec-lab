@@ -76,7 +76,7 @@ email: "mdgaines@ncsu.edu"
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Current Lab Members
+- Alumni
 ---
 
 In June 2024, I successfully defended my dissertation and completed my Ph.D. in Geospatial Analytics at North Carolina State University. I am excited to build on the final data chapter of my dissertation---where we used machine learning to classify surface water from high resolution satellite imagery---as a Postdoctoral Scholar in the GAEC lab.
